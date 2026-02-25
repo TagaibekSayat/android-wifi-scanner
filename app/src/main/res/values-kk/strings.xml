@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="_4_number">4 number</string>
+    <string name="app_name">WI-FI Талдау</string>
+    <string name="language">Тіл</string>
+    <string name="confirm_exit">Қосымшадан шығуды қалайсыз ба?</string>
+    <string name="yes">Иә</string>
+    <string name="no">Жоқ</string>
+    <string name="about">Қосымша туралы</string>
+    <string name="help">Көмек</string>
+    <string name="settings">Баптаулар</string>
+    <string name="change_pin">Кіру PIN кодын өзгерту</string>
+    <string name="exit">Шығу</string>
+    <string name="scan_wifi">Wi-Fi сканерлеу</string>
+    <string name="filter">Сүзгі</string>
+    <string name="filter_all">Барлығы</string>
+    <string name="filter_secure">Қорғалғандар</string>
+    <string name="filter_open">Ашықтар</string>
+    <string name="close">Жабу</string>
+    <string name="thinking_ai">ЖИ ойланып жатыр, 5 секунд күте тұрыңыз...</string>
+    <string name="ai_prompt">Талдау негізінде бұл Wi-Fi желісіне қосылудың қауіпсіз немесе қауіпті екенін нақты, қысқа 70 сөзбен түсіндір. Қосымша ақпаратсыз жауап бер. Қай тілде сұрақ қойылса, сол тілде жауап бер.Және жасанжы интелекктен төнетін қәуіп барма жоқпа соны айта кет</string>
+    <string name="password_manager">Құпиясөз басқарушы</string>
+    <string name="ai_help">ЖИ КӨМЕК</string>
+    <string name="tools">Құралдар</string>
+    <string name="generate_password">Құпиясөз жасау</string>
+    <string name="saved_password">Сақталған құпиясөздер</string>
+    <string name="chat">Чат</string>
+    <string name="back">Артқа</string>
+    <string name="write_message">Хабарлама жазыңыз</string>
+    <string name="send">Жіберу</string>
+    <string name="new_password">Жаңа құпиясөз</string>
+    <string name="password_length">Құпиясөз ұзындығы: 6</string>
+    <string name="character_set">Таңбалар жиыны</string>
+    <string name="uppercase">A-Z</string>
+    <string name="lowercase">a-z</string>
+    <string name="numbers">0-9</string>
+    <string name="special_chars">#$!</string>
+    <string name="password_length_prefix">Құпиясөз ұзындығы: %1$d</string>
+    <string name="clipboard_label">Жасалған құпиясөз</string>
+    <string name="copied">Көшірілді!</string>
+    <string name="error_no_charset">Қате: таңбалар жиыны таңдалмаған!</string>
+    <string name="saved_passwords">Сақталған Wi-Fi құпиясөздері</string>
+    <string name="add">Қосу</string>
+    <string name="delete_wifi_title">Wi-Fi-ды жою</string>
+    <string name="delete_wifi_message">Бұл сақталған Wi-Fi-ды өшіргіңіз келетініне сенімдісіз бе?</string>
+    <string name="deleted_toast">Wi-Fi өшірілді</string>
+    <string name="password_hidden">Құпиясөз: ********</string>
+    <string name="invalid_entry">Жарамсыз жазба</string>
+    <string name="wifi_name">Wi-Fi атауы</string>
+    <string name="wifi_password">Wi-Fi құпия сөзі</string>
+    <string name="save">Сақтау</string>
+    <string name="back_button_desc">Артқа қайту</string>
+    <string name="wifi_name_desc">Wi-Fi атауын енгізіңіз</string>
+    <string name="wifi_password_desc">Wi-Fi құпия сөзін енгізіңіз</string>
+    <string name="save_wifi_info_desc">Wi-Fi ақпаратын сақтау</string>
+    <string name="fill_all_fields">Барлық өрістерді толтырыңыз!</string>
+    <string name="wifi_name_colon">Wi-Fi атауы: </string>
+    <string name="wifi_password_colon">Құпия сөз: </string>
+    <string name="saved_successfully">Wi-Fi атауы мен құпия сөз сақталды!</string>
+    <string name="password_revealed">Құпиясөз: %1$s</string>
+    <string name="unknown_wifi">Белгісіз</string>
+    <string name="security_label">Қауіпсіздік</string>
+    <string name="signal_very_strong">Өте күшті сигнал</string>
+    <string name="signal_good">Жақсы сигнал</string>
+    <string name="signal_weak">Әлсіз сигнал</string>
+    <string name="open_network">Ашық</string>
+    <string name="help_intro_title">1️⃣ Кіріспе</string>
+    <string name="help_intro_desc">Бұл қолданба Wi-Fi құпиясөздерін сақтау және генерациялау үшін арналған.</string>
+    <string name="help_features_title">2️⃣ Негізгі мүмкіндіктер</string>
+    <string name="help_save_password">✅ Құпиясөзді сақтау + батырмасын басып, Wi-Fi атауы мен құпиясөзді енгізіңіз.</string>
+    <string name="help_generate_password">✅ Құпиясөз генерациялау Қауіпсіз құпиясөз алу үшін Генерация батырмасын басыңыз.</string>
+    <string name="help_wifi_list">✅ Wi-Fi тізімі Сақталған Wi-Fi атауларын көріп, олардың қауіпсіздігін тексеріңіз.</string>
+    <string name="help_ai_security_title">🤖 AI-негізделген қауіпсіздік</string>
+    <string name="help_ai_security_desc">
+        Бұл Wi-Fi желісінің қауіпсіздік деңгейін анықта.
+    Желінің аты (SSID), қорғаныс түрі (Security), сигнал қуаты және жиілігі берілген.
+    Сонымен қатар, жасанды интеллект көмегімен осы желіге шабуыл жасау мүмкіндігін қысқаша бағала.
+    Қауіпсіздік тәуекелдері болса, мысал келтір.
+    Қорытындыны қарапайым қолданушы түсінетіндей жаз.
+    </string>
+    <string name="help_ai_labels">🛡️ Қауіпсіз желілер Қауіпсіз, ал сенімсіз желілер Қауіпті деп белгіленеді.</string>
+    <string name="help_faq_title">3️⃣ Жиі қойылатын сұрақтар</string>
+    <string name="help_faq_answer">🔹 Құпиясөздер қайда сақталады? Барлық құпиясөздер құрылғы жадында сақталады.</string>
+    <string name="help_info_title">4️⃣ Қосымша ақпарат</string>
+    <string name="help_info_desc"> 📌 Сұрақтарыңыз бар ма? <a href="mailto:stagaiibek@gmail.com">✉ Бізге жазыңыз</a></string>
+    <string name="help_security_check_title">5️⃣ Wi-Fi қауіпсіздігін тексеру</string>
+    <string name="help_security_check_desc">🔒 Wi-Fi құпиясөздеріңіздің қауіпсіздігі мен мықтылығын тексеріңіз.</string>
+    <string name="help_security_ai_tip">🤖 Wi-Fi қауіпсіздігі бойынша көмек керек пе? AI қолдауы арқылы көмек сұрай аласыз!</string>
+    <string name="dark_mode">Түнгі режим</string>
+    <string name="ai_dialog_title">🧠 Жасанды интеллект пікірі</string>
+    <string name="ai_dialog_default_message">Мұнда жасанды интеллекттің жауабы көрсетіледі</string>
+    <string name="ai_risk_prefix">Жасанды интеллекттен төнетін қауіп:</string>
+    <string name="ai_risk_detected">⚠️ Қауіп бар: шифрлау әлсіз немесе осалдық бар.</string>
+    <string name="ai_risk_not_detected">✅ Қауіп жоқ: желі қауіпсіз.</string>
+    <string name="nav_home">Басты бет</string>
+    <string name="nav_wifi">WI-FI талдаушы</string>
+    <string name="nav_settings">Баптаулар</string>
+    <string name="wifi_name_label">Wi-Fi атауы:</string>
+    <string name="password_label">Құпиясөз:</string>
+    <string name="connect_button">Қосылу</string>
+    <string name="ssid_label">SSID</string>
+    <string name="security_prefix">Қауіпсіздік: WPA2</string>
+
+
+</resources>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="_4_number">4 number</string>
+    <string name="app_name">WI-FI Анализатор</string>
+    <string name="confirm_exit">Вы действительно хотите выйти?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="about">О приложении</string>
+    <string name="help">Помощь</string>
+    <string name="settings">Настройки</string>
+    <string name="language">Язык</string>
+    <string name="change_pin">Изменить PIN-код</string>
+    <string name="scan_wifi">Сканировать Wi-Fi</string>
+    <string name="filter">Фильтр</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_secure">Только защищённые</string>
+    <string name="filter_open">Только открытые</string>
+    <string name="close">Закрыть</string>
+    <string name="thinking_ai">ИИ думает, подождите 5 секунд...</string>
+    <string name="ai_prompt">На основе анализа кратко и точно в пределах 70 слов объясни, является ли подключение к данной Wi-Fi сети безопасным или опасным. Без дополнительной информации. Отвечай на том языке, на котором задан вопрос. Также укажи, существует ли угроза со стороны искусственного интеллекта или нет.</string>
+    <string name="exit">Выход</string>
+    <string name="password_manager">Менеджер паролей</string>
+    <string name="ai_help">ИИ ПОМОЩЬ</string>
+    <string name="tools">Инструменты</string>
+    <string name="generate_password">Создать пароль</string>
+    <string name="saved_password">Сохранённые пароли</string>
+    <string name="chat">Чат</string>
+    <string name="back">Назад</string>
+    <string name="write_message">Напишите сообщение</string>
+    <string name="send">Отправить</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="password_length">Длина пароля: 6</string>
+    <string name="character_set">Набор символов</string>
+    <string name="uppercase">A-Z</string>
+    <string name="lowercase">a-z</string>
+    <string name="numbers">0-9</string>
+    <string name="special_chars">#$!</string>
+    <string name="password_length_prefix">Длина пароля: %1$d</string>
+    <string name="clipboard_label">Сгенерированный пароль</string>
+    <string name="copied">Скопировано!</string>
+    <string name="error_no_charset">Ошибка: ни один набор символов не выбран!</string>
+    <string name="saved_passwords">Сохранённые Wi-Fi пароли</string>
+    <string name="add">Добавить</string>
+    <string name="delete_wifi_title">Удалить Wi-Fi</string>
+    <string name="delete_wifi_message">Вы уверены, что хотите удалить сохранённый Wi-Fi?</string>
+    <string name="deleted_toast">Wi-Fi удалён</string>
+    <string name="password_hidden">Пароль: ********</string>
+    <string name="invalid_entry">Недопустимая запись</string>
+    <string name="wifi_name">Имя Wi-Fi</string>
+    <string name="wifi_password">Пароль Wi-Fi</string>
+    <string name="save">Сохранить</string>
+    <string name="back_button_desc">Назад</string>
+    <string name="wifi_name_desc">Введите имя Wi-Fi</string>
+    <string name="wifi_password_desc">Введите пароль Wi-Fi</string>
+    <string name="save_wifi_info_desc">Сохранить информацию Wi-Fi</string>
+    <string name="fill_all_fields">Пожалуйста, заполните все поля!</string>
+    <string name="wifi_name_colon">Имя Wi-Fi: </string>
+    <string name="wifi_password_colon">Пароль Wi-Fi: </string>
+    <string name="saved_successfully">Имя и пароль Wi-Fi сохранены!</string>
+    <string name="password_revealed">Пароль: %1$s</string>
+    <string name="unknown_wifi">Неизвестно</string>
+    <string name="security_label">Безопасность</string>
+    <string name="signal_very_strong">Очень сильный сигнал</string>
+    <string name="signal_good">Хороший сигнал</string>
+    <string name="signal_weak">Слабый сигнал</string>
+    <string name="open_network">Открытая</string>
+    <string name="help_intro_title">1️⃣ Введение</string>
+    <string name="help_intro_desc">Это приложение предназначено для хранения и генерации Wi-Fi паролей.</string>
+    <string name="help_features_title">2️⃣ Основные функции</string>
+    <string name="help_save_password">✅ Сохранить пароль Нажмите + и введите имя и пароль Wi-Fi.</string>
+    <string name="help_generate_password">✅ Генерация пароля Нажмите Генерировать, чтобы получить надежный пароль.</string>
+    <string name="help_wifi_list">✅ Список Wi-Fi Просматривайте сохраненные сети и проверяйте их безопасность.</string>
+    <string name="help_ai_security_title">🤖 Безопасность Wi-Fi с ИИ</string>
+    <string name="help_ai_security_desc">
+        Нажмите на любую Wi-Fi сеть из списка, чтобы проанализировать её безопасность с помощью искусственного интеллекта.
+        Приложение определит слабые пароли, устаревшее шифрование (например, WEP) и при необходимости порекомендует более безопасные параметры.
+        Также будет оценён потенциальный риск атак с использованием ИИ.
+</string>
+    <string name="help_ai_labels">🛡️ Безопасные сети будут помечены как Защищенные, а рисковые — как Небезопасные.</string>
+    <string name="help_faq_title">3️⃣ Часто задаваемые вопросы</string>
+    <string name="help_faq_answer">🔹 Где хранятся пароли? Все пароли сохраняются в памяти устройства.</string>
+    <string name="help_info_title">4️⃣ Дополнительная информация</string>
+    <string name="help_info_desc">📌&#128204; Есть вопросы? <a href="mailto:stagaiibek@gmail.com">✉ Напишите нам</a></string>
+    <string name="help_security_check_title">5️⃣ Проверка безопасности Wi-Fi</string>
+    <string name="help_security_check_desc">🔒 Проверьте надежность и безопасность своих Wi-Fi паролей.</string>
+    <string name="help_security_ai_tip">🤖 Нужна помощь с безопасностью Wi-Fi?Обратитесь к поддержке на базе ИИ!</string>
+    <string name="dark_mode">Тёмная тема</string>
+    <string name="ai_dialog_title">🧠 Мнение ИИ</string>
+    <string name="ai_dialog_default_message">Здесь будет отображён ответ ИИ</string>
+    <string name="ai_risk_prefix">Риск со стороны искусственного интеллекта:</string>
+    <string name="ai_risk_detected">⚠️ Обнаружен риск: слабое шифрование или уязвимость.</string>
+    <string name="ai_risk_not_detected">✅ Риск не обнаружен: сеть безопасна.</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_wifi">WI-FI анализатор</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="wifi_name_label">Имя Wi-Fi:</string>
+    <string name="password_label">Пароль:</string>
+    <string name="connect_button">Подключиться</string>
+    <string name="ssid_label">SSID</string>
+    <string name="security_prefix">Безопасность: WPA2</string>
+
+</resources>

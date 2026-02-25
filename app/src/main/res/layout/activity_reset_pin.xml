@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <!-- Құлып белгішесі -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:contentDescription="Lock Icon"
+        android:src="@drawable/lock" />
+
+    <!-- Тақырып -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Change PIN"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkgreen"
+        android:layout_marginTop="16dp"
+        android:gravity="center"/>
+
+    <!-- Ескі PIN -->
+    <EditText
+        android:id="@+id/etOldPin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter old PIN"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:maxLength="4"
+        android:inputType="numberPassword"
+        android:padding="12dp"
+        android:background="@drawable/edittext"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Жаңа PIN -->
+    <EditText
+        android:id="@+id/etNewPin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter new PIN"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:maxLength="4"
+        android:inputType="numberPassword"
+        android:padding="12dp"
+        android:background="@drawable/edittext"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Батырма -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/button_setting"
+        android:padding="8dp"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnChangePin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:background="@android:color/transparent"
+            android:padding="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>

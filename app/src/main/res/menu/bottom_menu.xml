@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_Page"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/wifi_Page"
+        android:icon="@drawable/wifi_analyzer"
+        android:title="@string/nav_wifi" />
+
+    <item
+        android:id="@+id/settings_Page"
+        android:icon="@drawable/setting"
+        android:title="@string/nav_settings" />
+
+</menu>
